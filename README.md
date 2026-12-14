@@ -115,7 +115,7 @@ Las pruebas usan repositorios y clientes HTTP controlados; no certifican disponi
 
 **Miguel Arbeláez Vallejo**
 
-Desarrollador Full Stack con enfoque en backend
+Desarrollador Full Stack y móvil · [Portafolio](https://miguel-arbelaez-portfolio.onrender.com/#movil)
 
 - [GitHub](https://github.com/MiguelArbelaez0)
-- [LinkedIn](https://www.linkedin.com/in/miguel-arbelaez-v-57719542b/)
+- [LinkedIn](https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/)
